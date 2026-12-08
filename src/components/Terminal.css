@@ -1,0 +1,164 @@
+.term {
+  display: flex;
+  flex-direction: column;
+  background: var(--term-bg);
+  color: var(--term-text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  min-height: 0;
+  height: 100%;
+  font-family: var(--font-mono);
+  font-size: 0.86rem;
+}
+
+.term-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  background: rgba(255, 255, 255, 0.04);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.term-bar .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.dot.r {
+  background: #ff5f57;
+}
+.dot.y {
+  background: #febc2e;
+}
+.dot.g {
+  background: #28c840;
+}
+
+.term-title {
+  margin-left: 8px;
+  font-size: 0.75rem;
+  color: #8a96b3;
+}
+
+.term-scroll {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px 14px 14px;
+  min-height: 0;
+}
+
+.tl {
+  white-space: pre-wrap;
+  word-break: break-word;
+  line-height: 1.5;
+}
+
+.tl-cmd {
+  margin-top: 6px;
+  color: #ffffff;
+}
+
+.tp {
+  color: #8a96b3;
+  font-weight: 400;
+}
+
+.tp-user {
+  color: #6ee7b7;
+}
+
+.tp-path {
+  color: #93c5fd;
+}
+
+.tp-branch {
+  color: #ffb38a;
+}
+
+.tp-state {
+  color: #fca5a5;
+}
+
+.tl-err {
+  color: #ff8f8f;
+}
+
+.tl-ok {
+  color: #6ee7b7;
+}
+
+.tl-add {
+  color: #6ee7b7;
+}
+
+.tl-del {
+  color: #ff8f8f;
+}
+
+.tl-meta {
+  color: #8a96b3;
+}
+
+.tl-info {
+  color: #fcd34d;
+}
+
+.tl-hint {
+  color: #c4b5fd;
+  background: rgba(167, 139, 250, 0.1);
+  border-left: 3px solid #a78bfa;
+  padding: 2px 8px;
+  margin: 4px 0;
+  font-family: var(--font-ui);
+  font-size: 0.9em;
+}
+
+.term-input-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-top: 6px;
+  flex-wrap: wrap;
+}
+
+.term-input-row .tp {
+  font-weight: 400;
+  font-size: inherit;
+}
+
+.term-input {
+  flex: 1;
+  min-width: 140px;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: inherit;
+  padding: 0;
+  caret-color: var(--accent-strong);
+}
+
+.term-input:focus,
+.term-input:focus-visible {
+  outline: none;
+  box-shadow: none;
+}
+
+.term-mobile-bar {
+  display: none;
+  padding: 6px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  justify-content: flex-end;
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .term-mobile-bar {
+    display: flex;
+  }
+  .term-input {
+    font-size: 16px;
+  }
+}

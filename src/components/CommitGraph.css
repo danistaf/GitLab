@@ -1,0 +1,211 @@
+.graph {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  height: 100%;
+}
+
+.graph-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 0 0 6px;
+}
+
+.graph-title {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.graph-scroll {
+  overflow: auto;
+  flex: 1;
+  min-height: 0;
+}
+
+.graph-svg {
+  display: block;
+}
+
+.edge {
+  fill: none;
+  stroke-width: 3;
+  stroke-linecap: round;
+  transition: d 0.45s ease;
+}
+
+.edge.ghost {
+  stroke-dasharray: 4 5;
+  opacity: 0.45;
+}
+
+.node {
+  transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+  cursor: default;
+}
+
+.node[role='button'] {
+  cursor: pointer;
+}
+
+.node:focus-visible {
+  box-shadow: none;
+  outline: none;
+}
+
+.node:focus-visible .dot,
+.node.selected .dot {
+  stroke: var(--text);
+  stroke-width: 3;
+}
+
+.node-pop {
+  animation: pop 0.45s cubic-bezier(0.2, 1.4, 0.4, 1);
+  transform-origin: 0 0;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.dot {
+  stroke-width: 2.5;
+}
+
+.merge-inner {
+  fill: var(--bg-elev);
+}
+
+.node.ghost {
+  opacity: 0.5;
+}
+
+.node.ghost .dot {
+  stroke-dasharray: 3 3;
+}
+
+.head-ring {
+  fill: none;
+  stroke: var(--text);
+  stroke-width: 2;
+  opacity: 0.7;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  50% {
+    opacity: 0.25;
+  }
+}
+
+.pill rect {
+  fill: var(--surface-2);
+  stroke: var(--border-strong);
+}
+
+.pill text {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  fill: var(--text);
+  font-weight: 600;
+}
+
+.pill-head rect {
+  fill: var(--accent);
+  stroke: var(--accent);
+}
+
+.pill-head text {
+  fill: var(--accent-ink);
+}
+
+.pill-head-detached rect {
+  fill: var(--danger);
+  stroke: var(--danger);
+}
+
+.pill-head-detached text {
+  fill: #fff;
+}
+
+.pill-branch rect {
+  fill: var(--accent-soft);
+  stroke: var(--accent);
+}
+
+.pill-remote rect {
+  fill: var(--info-soft);
+  stroke: var(--info);
+  stroke-dasharray: 4 3;
+}
+
+.pill-tag rect {
+  fill: var(--warn-soft);
+  stroke: var(--warn);
+}
+
+.pill-stash rect {
+  fill: transparent;
+  stroke: var(--text-faint);
+  stroke-dasharray: 2 2;
+}
+
+.msg {
+  font-size: 12.5px;
+  fill: var(--text-muted);
+  font-family: var(--font-ui);
+}
+
+.msg .hash {
+  font-family: var(--font-mono);
+  fill: var(--text-faint);
+}
+
+.graph-empty {
+  display: grid;
+  place-content: center;
+  text-align: center;
+  height: 100%;
+  min-height: 120px;
+  color: var(--text-muted);
+  padding: 20px;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+}
+
+.graph-text {
+  margin: 0;
+  padding-left: 1.4em;
+  font-size: 0.88rem;
+  overflow: auto;
+}
+
+.graph-text li {
+  margin-bottom: 4px;
+}
+
+.pill-inline {
+  display: inline-block;
+  margin-left: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  padding: 0 6px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+}
+
+.pill-inline.pill-head {
+  background: var(--accent);
+  color: var(--accent-ink);
+}

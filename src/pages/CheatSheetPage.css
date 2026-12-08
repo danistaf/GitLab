@@ -1,0 +1,184 @@
+.cheat {
+  padding: 32px 0;
+}
+
+.cheat-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.cheat-head h1 {
+  font-size: 2rem;
+  margin: 0 0 4px;
+}
+
+.cheat-head p {
+  margin: 0;
+  max-width: 60ch;
+}
+
+.cheat-tools {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.cheat-tools .input {
+  width: min(320px, 70vw);
+}
+
+.cheat-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.cheat-index a {
+  font-size: 0.85rem;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.cheat-index a:hover {
+  color: var(--text);
+  border-color: var(--border-strong);
+}
+
+.cheat-grid {
+  columns: 2 460px;
+  column-gap: 18px;
+}
+
+.cheat-section {
+  break-inside: avoid;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  margin-bottom: 18px;
+  scroll-margin-top: calc(var(--header-h) + 16px);
+}
+
+.cheat-section h2 {
+  font-size: 1.05rem;
+  margin: 0 0 10px;
+}
+
+.cheat-section ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.cheat-section li {
+  display: grid;
+  gap: 3px;
+}
+
+.cheat-cmd {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+  background: var(--term-bg);
+  color: var(--term-text);
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  padding: 6px 10px;
+}
+
+.cheat-cmd code {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.cheat-cmd:hover {
+  border-color: var(--accent);
+}
+
+.cheat-cmd:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+
+.cheat-cmd.is-danger {
+  border-left: 3px solid var(--warn);
+}
+
+.cheat-copy {
+  color: var(--text-faint);
+  font-size: 0.85rem;
+}
+
+.cheat-desc {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.cheat-lesson {
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.cheat-tip {
+  margin-top: 8px;
+  font-size: 0.92rem;
+}
+
+@media print {
+  .site-header,
+  .site-footer,
+  .cheat-tools,
+  .cheat-index,
+  .cheat-tip,
+  .cheat-lesson,
+  .cheat-copy {
+    display: none !important;
+  }
+  .cheat {
+    padding: 0;
+  }
+  .cheat-grid {
+    columns: 2;
+  }
+  .cheat-section {
+    border-color: #999;
+    background: #fff;
+    color: #000;
+  }
+  .cheat-cmd {
+    background: #f2f2f2;
+    color: #000;
+  }
+  .cheat-desc {
+    color: #333;
+  }
+}
+
+@media (max-width: 560px) {
+  .cheat-tools {
+    width: 100%;
+  }
+  .cheat-tools .input {
+    flex: 1;
+    min-width: 0;
+    width: auto;
+  }
+}

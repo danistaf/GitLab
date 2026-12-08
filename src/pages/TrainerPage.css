@@ -1,0 +1,166 @@
+.trainer {
+  padding: 32px 0;
+  display: grid;
+  gap: 18px;
+  max-width: 980px;
+}
+
+.tr-head h1 {
+  font-size: 2rem;
+  margin: 0 0 4px;
+}
+
+.tr-head p {
+  margin: 0;
+  max-width: 70ch;
+}
+
+.tr-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+}
+
+.tr-card h2 {
+  font-size: 1.15rem;
+  margin: 0 0 12px;
+}
+
+.tr-small {
+  font-size: 0.88rem;
+}
+
+.tr-toggles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.tr-toggle {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.tr-toggle input {
+  appearance: none;
+  flex: none;
+  width: 40px;
+  height: 22px;
+  margin-top: 2px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 1px solid var(--border-strong);
+  position: relative;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.tr-toggle input::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--text-muted);
+  transition: transform 0.15s;
+}
+
+.tr-toggle input:checked {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.tr-toggle input:checked::after {
+  transform: translateX(18px);
+  background: #fff;
+}
+
+.tr-toggle input:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+
+.tr-toggle label {
+  display: grid;
+  gap: 2px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.tr-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.tr-msg {
+  min-height: 1.4em;
+  margin: 8px 0 0;
+  font-size: 0.88rem;
+  color: var(--ok);
+}
+
+.tr-scenarios {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.tr-scenarios li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.tr-scenarios li > div {
+  display: grid;
+  gap: 2px;
+  font-size: 0.9rem;
+}
+
+.tr-phase {
+  border-top: 1px solid var(--border);
+  padding: 10px 0;
+}
+
+.tr-phase summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.tr-phase summary .muted {
+  font-weight: 400;
+  font-size: 0.88rem;
+}
+
+.tr-phase ol {
+  margin: 10px 0 0;
+  display: grid;
+  gap: 10px;
+}
+
+.tr-notes {
+  list-style: none;
+  padding: 0;
+  margin: 4px 0 0;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  display: grid;
+  gap: 2px;
+}
+
+.tr-toggle label .muted {
+  font-weight: 400;
+}

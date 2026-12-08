@@ -1,0 +1,157 @@
+.roadmap {
+  padding: 32px 0;
+}
+
+.roadmap-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.roadmap-head h1 {
+  font-size: 2rem;
+}
+
+.roadmap-progress {
+  min-width: 260px;
+  display: grid;
+  gap: 8px;
+}
+
+.phases {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 18px;
+}
+
+.phase {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px;
+  scroll-margin-top: calc(var(--header-h) + 16px);
+}
+
+.phase-done {
+  border-color: var(--ok);
+}
+
+.phase-head {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 14px;
+  align-items: start;
+}
+
+.phase-head h2 {
+  font-size: 1.15rem;
+  margin: 0 0 2px;
+}
+
+.phase-head p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.phase-num {
+  color: var(--accent-strong);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  display: block;
+}
+
+:root[data-theme='light'] .phase-num {
+  color: var(--accent);
+}
+
+.phase-icon {
+  font-size: 1.6rem;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  background: var(--surface-2);
+  border-radius: 14px;
+}
+
+.phase-lessons {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 8px;
+}
+
+.lesson-card {
+  display: grid;
+  grid-template-columns: 30px 1fr auto;
+  gap: 10px;
+  align-items: start;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg-elev);
+  text-decoration: none;
+  color: var(--text);
+  height: 100%;
+  transition: border-color 0.15s, transform 0.15s;
+}
+
+a.lesson-card {
+  color: var(--text);
+}
+
+.lesson-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+
+.lc-num {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--surface-2);
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.is-done .lc-num {
+  background: var(--ok);
+  color: #04130d;
+}
+
+.is-started .lc-num {
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+.lc-body {
+  display: grid;
+  gap: 2px;
+}
+
+.lc-title {
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.lc-goal {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.lc-meta {
+  font-size: 0.72rem;
+  color: var(--text-faint);
+  white-space: nowrap;
+}

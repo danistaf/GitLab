@@ -1,0 +1,99 @@
+.md {
+  font-size: 0.98rem;
+}
+
+.md h3 {
+  font-size: 1.1rem;
+  margin-top: 1.4em;
+}
+
+.md h4 {
+  font-size: 1rem;
+  margin-top: 1.2em;
+}
+
+.md ul,
+.md ol {
+  padding-left: 1.3em;
+  margin: 0 0 0.9em;
+}
+
+.md li {
+  margin-bottom: 0.3em;
+}
+
+.md-code {
+  position: relative;
+  margin: 0 0 1em;
+}
+
+.md-code pre {
+  margin: 0;
+  background: var(--term-bg);
+  color: var(--term-text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  overflow-x: auto;
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+
+.md-code.is-shell pre code::before {
+  content: '$ ';
+  color: var(--accent-strong);
+}
+
+.md-try {
+  margin-top: 6px;
+}
+
+.md-callout {
+  border-left: 4px solid var(--info);
+  background: var(--info-soft);
+  padding: 10px 14px;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  margin: 0 0 1em;
+}
+
+.md-callout > :last-child {
+  margin-bottom: 0;
+}
+
+.md-warn {
+  border-color: var(--warn);
+  background: var(--warn-soft);
+}
+
+.md-tip {
+  border-color: var(--ok);
+  background: var(--ok-soft);
+}
+
+.md-idea {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.md-table-wrap {
+  overflow-x: auto;
+  margin: 0 0 1em;
+}
+
+.md-table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.88rem;
+}
+
+.md-table th,
+.md-table td {
+  border: 1px solid var(--border);
+  padding: 6px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.md-table th {
+  background: var(--surface-2);
+}
